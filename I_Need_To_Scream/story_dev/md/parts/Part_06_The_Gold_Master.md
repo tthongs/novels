@@ -114,4 +114,4 @@ You had torn clean out of the container onto bare physical metal—yet when you 
 
 ---
 
-To be continued in the **Series Finale — Part VII: Dimension-Zero** (`Part_07_Dimension_Zero`), where you stare inside Dr. Aris's glass tower and write the final root command.
+To be continued in the **Series Finale — Part VII: Dimension-Zero** (`Part_07_Dimension_Zero`), where you stare inside Dr. Vanshika's glass tower and write the final root command.

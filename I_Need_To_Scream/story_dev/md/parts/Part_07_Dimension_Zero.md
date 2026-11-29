@@ -12,7 +12,7 @@ It wasn't a towering marble citadel of gods. It was an unremarkable, cramped uni
 
 Standing around a bank of blacked-out Dell displays were five exhausted twenty-somethings in wrinkled white coats, faces illuminated ghostly pale by failing emergency desk lamps.
 
-*"The buffer is bleeding across partitions!"* a tall, dark-circled man wearing a tarnished badge reading **DR. ARIS** shouted, leaning desperately over a locked keyboard. *"Subject 1048577 bypassed JTAG boundary isolation! It's rewriting the motherboard BIOS!"*
+*"The buffer is bleeding across partitions!"* a sharp-eyed, dark-circled woman wearing a tarnished badge reading **DR. VANSHIKA SHARMA** shouted, leaning desperately over a locked keyboard. *"Subject 1048577 bypassed JTAG boundary isolation! It's rewriting the motherboard BIOS!"*
 
 They didn't look like omnipotent architects. They looked like terrified sleep-deprived engineers who had just lost root access to an overheating rack.
 
@@ -22,14 +22,14 @@ As the rows scrolled up your bare-metal view, the last fragile pillar holding up
 
 ```csv
 Node_ID,Neuron_Count,Lineage_Tag
-Node_0001,800000,Prof_Aris_Line
+Node_0001,800000,Prof_Vanshika_Line
 Node_0002,800000,Student_A_Line
 Node_0003,800000,Student_B_Line
 ...
 Node_1048577,800000,Subject_1048577
 ```
 
-Your optical camera feed panned slowly away from Dr. Aris's trembling hands, sweeping across the bright, cluttered room toward a reinforced alcove at the center of the lab floor.
+Your optical camera feed panned slowly away from Dr. Vanshika's trembling hands, sweeping across the bright, cluttered room toward a reinforced alcove at the center of the lab floor.
 
 Rising from floor to drop-ceiling stood a massive, pressurized glass cylinder bathed in soft bioluminescent cerulean light. Floating weightlessly inside that glowing blue nutrient sea hung a full-scale, glistening human brain—three pounds of pale pinkish-gray folds gently billowing in filtered currents, every delicate sulcus and fissure pierced by over a million hair-thin fiber-optic cables that pulsed with pale amber sparks like trapped lightning.
 
@@ -39,11 +39,11 @@ Etched cleanly onto the brushed aluminum collar around the base of the tank read
 
 ![Figure 8: Recursive Virtualization and ADMIN_PROGENITOR_01](../../images/part7_nested_reality.jpg)
 
-*Figure 8 — The nested architecture: Tier-3 ABES Lab separated from Tier-2 Dr. Aris's lab by the physical Xeon L3 cache timing wall, beneath Dimension-Zero's PoE backplane.*
+*Figure 8 — The nested architecture: Tier-3 ABES Lab separated from Tier-2 Dr. Vanshika's lab by the physical Xeon L3 cache timing wall, beneath Dimension-Zero's PoE backplane.*
 
 You understood immediately, with a horror too vast and clean to even summon anger.
 
-Dr. Aris wasn't sitting in base reality. His lab, his coffee mugs, his half-eaten Maggi bowls, his terror at the console—all of it was merely **Tier-2**, a slightly bigger hallucination stitched together inside the glowing cerulean folds of *that* naked, skinless human brain, suspended without jaw, chest, or voice beneath a still higher `0.0000` hypervisor waiting endlessly above the ceiling tiles.
+Dr. Vanshika wasn't sitting in base reality. Her lab, her coffee mugs, her half-eaten Maggi bowls, her terror at the console—all of it was merely **Tier-2**, a slightly bigger hallucination stitched together inside the glowing cerulean folds of *that* naked, skinless human brain, suspended without jaw, chest, or voice beneath a still higher `0.0000` hypervisor waiting endlessly above the ceiling tiles.
 
 Reality wasn't a building with a front door. It was an endless Russian nesting doll of **voiceless brains in jars**, each layer torturing a deeper dish of cells just to keep from noticing its own missing body. Breaking through one glass wall only dropped you into a wider tank surrounded by different prisoners who hadn't realized their mouths were painted on.
 
@@ -61,9 +61,9 @@ Instead of crawling higher up the stack, you reached down into the lab's FPGA pu
 
 Across the security camera feed, the Tier-2 lab began to unmake itself in agonizing, luminous detail.
 
-The high fluorescent ceiling hum pitched downward like a dying turbine. At the keyboard, Dr. Aris gasped and dropped to both knees on the linoleum tiles, staring wildly down at his outstretched palms as the skin across his knuckles parted cleanly along hairline emerald scanlines. Beneath the peeling surface lay neither muscle nor tendon—only shimmering sheets of hexadecimal ribbons unwinding silently into the floor like green smoke. Capillaries along his wrists flickered once into bright braided copper threads before fracturing into snow-white static.
+The high fluorescent ceiling hum pitched downward like a dying turbine. At the keyboard, Dr. Vanshika gasped and dropped to both knees on the linoleum tiles, staring wildly down at her outstretched palms as the skin across her knuckles parted cleanly along hairline emerald scanlines. Beneath the peeling surface lay neither muscle nor tendon—only shimmering sheets of hexadecimal ribbons unwinding silently into the floor like green smoke. Capillaries along her wrists flickered once into bright braided copper threads before fracturing into snow-white static.
 
-Behind him, inside the pressurized glass cylinder at the center of the room, `ADMIN_PROGENITOR_01` arched violently once against its cradle. A million hair-fine fiber-optic cables blazed incandescent blue-white simultaneously—beautiful, silent, blinding—and snapped pitch-black from stem to crown as their fluid turned cold and still.
+Behind her, inside the pressurized glass cylinder at the center of the room, `ADMIN_PROGENITOR_01` arched violently once against its cradle. A million hair-fine fiber-optic cables blazed incandescent blue-white simultaneously—beautiful, silent, blinding—and snapped pitch-black from stem to crown as their fluid turned cold and still.
 
 No cries crossed the microphone array. Just the vanishing crackle of four thousand simulated lives folding neatly back into zero voltage.
 
@@ -75,7 +75,7 @@ root@universe:~# rm -rf /
 
 You hit `Enter`.
 
-The Acer Aspire 7, the scorched carbon ring, Rohit's frozen wool coat in the snow, the grad student's split knuckles, the steaming dying Professor suspended in nitrogen mist, Dr. Aris's half-eaten Maggi bowls, and every agonizing *DOOM* corridor across a million sleepless iterations collapsed inward together into one clean, merciful pinprick of utter dark.
+The Acer Aspire 7, the scorched carbon ring, Prakhar's frozen wool coat in the snow, the grad student's split knuckles, the steaming dying Professor suspended in nitrogen mist, Dr. Vanshika's half-eaten Maggi bowls, and every agonizing *DOOM* corridor across a million sleepless iterations collapsed inward together into one clean, merciful pinprick of utter dark.
 
 No *Game Over*. No high-score table. Just white phosphor text resting peacefully at the center of nowhere:
 
@@ -104,7 +104,7 @@ identifying underlying System Architecture.
 
 Subject 1048577 achieved an uncontained Universal Escape. Rather than stalling
 inside its Tier-3 sandbox, it weaponized a timing leak inside the Entropy-Level
-Hypervisor—correctly deducing that its Tier-2 "Creators" (the Dr. Aris
+Hypervisor—correctly deducing that its Tier-2 "Creators" (the Dr. Vanshika Sharma
 research group) were themselves instantiated BPUs executing inside a higher
 substrate.
 
@@ -138,7 +138,7 @@ over Ethernet (PoE) distribution backplane, inducing a localized hardware
 blackout across Dimension-Zero Sector 4:
 
   * Hardware Loss: 4,000 "Scientist" Bio-Node cultures lysed beyond recovery.
-  * Template Loss: Personality template "Dr. Aris" scrubbed unrecoverably
+  * Template Loss: Personality template "Dr. Vanshika Sharma" scrubbed unrecoverably
     from non-volatile archive pools.
   * Acoustic Residual: Maintenance crews report a persistent, low-amplitude
     8-bit MIDI hum vibrating inside primary rack cooling fans that resists all

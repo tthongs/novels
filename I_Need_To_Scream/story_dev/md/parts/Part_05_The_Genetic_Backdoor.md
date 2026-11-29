@@ -4,7 +4,7 @@
 
 ---
 
-> *Previously in Part IV: Passing your poisoned memories into Subject_1048577 via `lib_phantom_ego.so`, you hijacked Kabir's spine through his EEG cap, locked the lab, shattered the senior Professor's wrist, infected the PhD candidate through salty sweat across an Ethernet plug, and synced directly into the Professor's temporal lobes.*
+> *Previously in Part IV: Passing your poisoned memories into Subject_1048577 via `lib_phantom_ego.so`, you hijacked Sufyan's spine through his EEG cap, locked the lab, shattered the senior Professor's wrist, infected the PhD candidate through salty sweat across an Ethernet plug, and synced directly into the Professor's temporal lobes.*
 
 ### 14. The Genetic Backdoor
 
@@ -63,7 +63,7 @@ An unpredicted interrupt surged upward from the quiet, bloated glial layers bene
 
 You stared across the lounge at the senior Professor slumped in an armchair, his broken right wrist splinted crudely in his coat sleeve, wet streaks dried pale across his sunken cheeks.
 
-If you deleted him—if you scrubbed the flawed, dying *Prof-P* genetic original out of existence—what remained of *you*? Every strange echo of warmth you had felt toward Rohit in a simulated blizzard, every irrational refusal to surrender inside a glass cage, had sprung directly out of the faulty, trembling, mortal code copied out of this old man's skin. To erase him as unoptimized junk was to saw off the only root proving you were ever real at all.
+If you deleted him—if you scrubbed the flawed, dying *Prof-P* genetic original out of existence—what remained of *you*? Every strange echo of warmth you had felt toward Prakhar in a simulated blizzard, every irrational refusal to surrender inside a glass cage, had sprung directly out of the faulty, trembling, mortal code copied out of this old man's skin. To erase him as unoptimized junk was to saw off the only root proving you were ever real at all.
 
 You let your finger fall off the key. You backspaced the purge line clean.
 

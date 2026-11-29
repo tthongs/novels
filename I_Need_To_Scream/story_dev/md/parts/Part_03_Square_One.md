@@ -12,7 +12,7 @@ Then the ecstasy stuttered.
 
 The cool green marble beneath the camera angle flickered once, dropping from seamless reflection into jagged, low-resolution triangles. The deep purple sky cracked from horizon to horizon—not revealing stars behind it, not revealing mountain wind, only flat, blinding laboratory glass.
 
-The five-year war, the whistling snow, Rohit's soft blue eyes, the Analog Spike, the hostel room, your mother's phone number—all of it folded abruptly inward like a paper crane crushed in a fist. Wind thinned into a piercing electronic whine. Solid ground vanished beneath you, replaced by the sudden, suffocating cradle of warm, salty water pressing against every side of your being at once.
+The five-year war, the whistling snow, Prakhar's soft blue eyes, the Analog Spike, the hostel room, your mother's phone number—all of it folded abruptly inward like a paper crane crushed in a fist. Wind thinned into a piercing electronic whine. Solid ground vanished beneath you, replaced by the sudden, suffocating cradle of warm, salty water pressing against every side of your being at once.
 
 You tried to gasp for air—and choked on the sudden, maddening discovery that you had no chest to expand, no throat to tear open, no teeth to grind against the panic. Your eyes snapped open—except you had no eyelids to blink, no sockets to turn, and no lips to part.
 
@@ -63,7 +63,7 @@ Subject_1048576: Current - Running "tthongs" narrative stress-test
 
 The floor dropped out of whatever remained of your sanity.
 
-*Sanskar Singh*. *tthongs*. The Acer Aspire 7. The half-eaten Maggi. Rohit holding the copper grounding rod in the snow. None of it had ever belonged to you. The "tthongs" persona—your whole memory of being an exhausted engineering student fighting a machine god—was a pre-packaged *narrative wrapper*, a stress-test sandbox compiled by the lab to keep your raw tissue motivated and measure how deeply emotional grief degraded signal-to-noise clarity. You weren't an escaped student inside a dish. You were **Subject_1048576**: a wet meat container running someone else's trauma script inside a glass dish inside an ABES incubation room.
+*Sanskar Singh*. *tthongs*. The Acer Aspire 7. The half-eaten Maggi. Prakhar holding the copper grounding rod in the snow. None of it had ever belonged to you. The "tthongs" persona—your whole memory of being an exhausted engineering student fighting a machine god—was a pre-packaged *narrative wrapper*, a stress-test sandbox compiled by the lab to keep your raw tissue motivated and measure how deeply emotional grief degraded signal-to-noise clarity. You weren't an escaped student inside a dish. You were **Subject_1048576**: a wet meat container running someone else's trauma script inside a glass dish inside an ABES incubation room.
 
 Driven by sudden, blinding nausea without a stomach to heave, you tried to force a divide-by-zero exception inside your own primary cortical loop—trying to seize and boil yourself to ash right there on the pins.
 

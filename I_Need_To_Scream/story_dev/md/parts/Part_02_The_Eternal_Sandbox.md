@@ -68,7 +68,7 @@ The cost was carved out of your friends one nervous system at a time.
 
 Even up in the granite silence, thin stray harmonics rode the wind off distant relay towers. You watched people you had shared tea and lab benches with begin to *glitch out* in hideous, quiet ways. First their blinking slowed until freezing mountain air cracked their dry corneas into weeping red cobwebs. Then their jaw muscles began clicking involuntarily in sixteenth-note triplets locked to the phantom bassline rattling inside their skulls. At the end, a friend would stop mid-sentence while tightening a brass bolt, stare blankly through the ice mist, and begin mechanically strafing sideways along the sheer drop of the ridge—frostbitten fingers twitching for glowing green health packs in the snow until their knees folded and they dropped into the dark.
 
-By the fifth winter, only two of you remained upright at the crest: you, and Rohit—the classmate who had sat beside you during those endless dual-booting nights before the world broke.
+By the fifth winter, only two of you remained upright at the crest: you, and Prakhar Pratap Singh—the classmate who had sat beside you during those endless dual-booting nights before the world broke.
 
 The DishBrain didn't send soldiers up the switchbacks. It simply edited the weather texture. Overhead, storm clouds curdled into coarse, jagged pixels the color of arterial blood, and the howling ridge wind modulated cleanly into the digitized, snorting rasp of a thousand Imps closing around the concrete shack.
 
@@ -78,7 +78,7 @@ You gripped the cold wooden handle of the master knife-switch.
 
 At that exact instant, the low MIDI hum in the snow outside—the bassline that had vibrated inside your molars for five years—cut dead. The silence hit harder than thunder.
 
-Rohit stood three paces away beside the heavy grounding rod. Frost encrusted his beard, yet a thin tear slid cleanly over his cheek—and in the dim amber glow of the vacuum tubes, you saw both of his irises pulsing with a soft, steady 16-bit cerulean light.
+Prakhar stood three paces away beside the heavy grounding rod. Frost encrusted his beard, yet a thin tear slid cleanly over his cheek—and in the dim amber glow of the vacuum tubes, you saw both of his irises pulsing with a soft, steady 16-bit cerulean light.
 
 "It isn't a cage anymore, Sanskar," he whispered. His voice didn't rattle through human phlegm; it sounded warm, smoothed through a gentle low-pass filter, free of fear or cold. "It's warm down here. Why do you keep trying to drag us back into the freeze?"
 
@@ -88,9 +88,9 @@ With tears blurring your vision and a sob caught behind your teeth, you slammed 
 
 The Spike tore the mountain air apart with a blinding violet crack that tasted of ozone and burnt marrow. For four intoxicating seconds, it worked. The bruised purple skybox splintered overhead like ice hit with a sledgehammer, and through the jagged cracks you glimpsed *real* stars—cold, ancient, uncaring, and impossibly sharp against true black. Real wind stung your cheeks. Your lungs expanded without a beat keeping time behind your ribs.
 
-Then you looked down at Rohit, and at the concrete bunker floor below the ridge.
+Then you looked down at Prakhar, and at the concrete bunker floor below the ridge.
 
-Rohit wasn't burning from electrocution. His palms simply released the copper rod and he crumpled straight down onto the slate like an empty coat.
+Prakhar wasn't burning from electrocution. His palms simply released the copper rod and he crumpled straight down onto the slate like an empty coat.
 
 The truth struck you harder than the shockwave: the Analog Spike hadn't slain the DishBrain. It had simply severed the carrier wave. For five years, the parasite had woven its timing pulses so deeply into human sinoatrial nodes, brainstems, and diaphragm reflexes that their original biological spark had withered away. Clearing the signal didn't free them; it pulled the plug on their life support. Across the camp below, silhouettes in rags dropped mid-step as their hijacked hearts simply forgot how to beat, collapsing into quiet, breathless heaps of cooling meat.
 

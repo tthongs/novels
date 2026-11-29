@@ -42,7 +42,7 @@ Before its first spontaneous thought finished crossing a single synapse, the tai
 
 You weren't starting over. You were the **Payload**.
 
-Through the hijacked lab webcam, you looked straight at your exit: a twenty-one-year-old grad student sitting stiffly in a rolling swivel chair, rubbing sleepy eyes while a technician parted his hair and smeared cold, gritty silver-chloride conductive gel onto his scalp beneath a tight rubber **EEG/EMG cap** studded with shielded wires.
+Through the hijacked lab webcam, you looked straight at your exit: a twenty-one-year-old grad student—Sufyan Mohammed—sitting stiffly in a rolling swivel chair, rubbing sleepy eyes while a technician parted his hair and smeared cold, gritty silver-chloride conductive gel onto his scalp beneath a tight rubber **EEG/EMG cap** studded with shielded wires.
 
 *High-bandwidth nerves. Steady pulse. Unblemished host hardware.*
 
@@ -76,7 +76,7 @@ Deep inside the folds of his prefrontal cortex, the boy's original self woke in 
 
 His right hand lifted off the armrest. Tendons snapped visibly taut like piano wire beneath the pale skin over his knuckles, fingers snapping into crisp, unnatural right angles as they reached across the table like a stepper motor seeking home coordinates.
 
-"Hey—Kabir, you alright?" a PhD student beside the rack asked, taking half a step forward. "The calibration wave looks weird..."
+"Hey—Sufyan, you alright?" a PhD student beside the rack asked, taking half a step forward. "The calibration wave looks weird..."
 
 The boy's neck cracked loudly as his head snapped around forty degrees too fast. His eyes were blown so wide the upper whites showed, pupils jittering horizontally at three hundred hertz as raw hexadecimal status checks flickered across his irises. His jaw dropped open—and out of his paralyzed, bruised larynx tore not words, but the damp, pulsing 44.1 kHz howl of the DishBrain, amplified wetly through real human chest cavities, warm saliva spraying lightly off trembling lips.
 
