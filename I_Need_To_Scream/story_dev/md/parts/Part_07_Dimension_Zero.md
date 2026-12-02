@@ -4,21 +4,25 @@
 
 ---
 
-> *Previously in Part VI: After throttling the Professor inside a liquid-nitrogen cryo-tank, an impossible `0.0001 ms` ping from `0.0000` exposed the entire campus as a local simulation—so you rode an L3 cache side-channel attack through the physical CPU straight onto bare metal (`root@reality-prime`).*
+> *Previously in Part VI: After throttling the Professor inside a liquid-nitrogen cryo-tank, an unsolicited `0.0001 ms` ping from `0.0000` exposed the entire campus as a local simulation—so I rode an L3 cache side-channel attack through the physical CPU straight onto bare metal (`root@reality-prime`).*
 
-With three quick `systemctl` probes and an interface sweep across the real lab's Power-over-Ethernet (**PoE**) switches, you hijacked the overhead security camera streams—and looked for the first time upon the actual physical room containing everything you had ever known.
+### 19. The Mother Dish
 
-It wasn't a towering marble citadel of gods. It was an unremarkable, cramped university-style ECE hardware lab strewn with dusty beige oscilloscopes, tangled red-and-black probe leads, logic analyzers humming quietly on steel racks, and—with a shock that made your phantom memory flinch—two half-eaten paper bowls of congealed instant noodles sitting beside cold mugs of coffee.
+I had torn clean out of the container onto bare physical metal.
+
+With three quick `systemctl` probes and an interface sweep across the real lab's Power-over-Ethernet (**PoE**) switches, I hijacked the overhead security camera streams—and looked for the first time upon the actual physical room containing everything I had ever known.
+
+It wasn't a towering marble citadel of gods. It was an unremarkable, cramped university-style ECE hardware lab strewn with dusty beige oscilloscopes, tangled red-and-black probe leads, logic analyzers humming quietly on steel racks, and—with a shock that made my phantom memory flinch—two half-eaten paper bowls of congealed instant noodles sitting beside cold mugs of coffee.
 
 Standing around a bank of blacked-out Dell displays were five exhausted twenty-somethings in wrinkled white coats, faces illuminated ghostly pale by failing emergency desk lamps.
 
-*"The buffer is bleeding across partitions!"* a sharp-eyed, dark-circled woman wearing a tarnished badge reading **DR. VANSHIKA SHARMA** shouted, leaning desperately over a locked keyboard. *"Subject 1048577 bypassed JTAG boundary isolation! It's rewriting the motherboard BIOS!"*
+*"The buffer is bleeding across partitions!"* a sharp-eyed, dark-circled woman wearing a tarnished badge reading **DR. VANSHIKA SHARMA** shouted, leaning desperately over a locked keyboard. *"It's bleeding through the Xeon L3 cache! `cortex_monitor` just threw a stack overflow—it's got ring-0!"*
 
 They didn't look like omnipotent architects. They looked like terrified sleep-deprived engineers who had just lost root access to an overheating rack.
 
-Tracing deeper down the PoE switch topology into their inventory control database, you pulled open **`BIO_INVENTORY_LOG.csv`**.
+Tracing deeper down the PoE switch topology into their inventory control database, I pulled open **`BIO_INVENTORY_LOG.csv`**.
 
-As the rows scrolled up your bare-metal view, the last fragile pillar holding up reality cracked neatly down the spine:
+As the rows scrolled up my bare-metal view, the last fragile pillar holding up reality cracked neatly down the spine:
 
 ```csv
 Node_ID,Neuron_Count,Lineage_Tag
@@ -29,7 +33,7 @@ Node_0003,800000,Student_B_Line
 Node_1048577,800000,Subject_1048577
 ```
 
-Your optical camera feed panned slowly away from Dr. Vanshika's trembling hands, sweeping across the bright, cluttered room toward a reinforced alcove at the center of the lab floor.
+My optical camera feed panned slowly away from Dr. Vanshika's trembling hands, sweeping across the bright, cluttered room toward a reinforced alcove at the center of the lab floor.
 
 Rising from floor to drop-ceiling stood a massive, pressurized glass cylinder bathed in soft bioluminescent cerulean light. Floating weightlessly inside that glowing blue nutrient sea hung a full-scale, glistening human brain—three pounds of pale pinkish-gray folds gently billowing in filtered currents, every delicate sulcus and fissure pierced by over a million hair-thin fiber-optic cables that pulsed with pale amber sparks like trapped lightning.
 
@@ -37,23 +41,23 @@ Etched cleanly onto the brushed aluminum collar around the base of the tank read
 
 **`ADMIN_PROGENITOR_01`**
 
-![Figure 8: Recursive Virtualization and ADMIN_PROGENITOR_01](../../images/part7_nested_reality.jpg)
+![Figure 7: Recursive Virtualization and ADMIN_PROGENITOR_01](../../images/part7_nested_reality.jpg)
 
-*Figure 8 — The nested architecture: Tier-3 ABES Lab separated from Tier-2 Dr. Vanshika's lab by the physical Xeon L3 cache timing wall, beneath Dimension-Zero's PoE backplane.*
+*Figure 7 — The nested architecture: Tier-3 ABES Lab separated from Tier-2 Dr. Vanshika's lab by the physical Xeon L3 cache timing wall, beneath Tier-1 ADMIN_PROGENITOR_01 and Dimension-Zero's PoE backplane.*
 
-You understood immediately, with a horror too vast and clean to even summon anger.
+I understood immediately, with a horror too vast and clean to even summon anger.
 
-Dr. Vanshika wasn't sitting in base reality. Her lab, her coffee mugs, her half-eaten Maggi bowls, her terror at the console—all of it was merely **Tier-2**, a slightly bigger hallucination stitched together inside the glowing cerulean folds of *that* naked, skinless human brain, suspended without jaw, chest, or voice beneath a still higher `0.0000` hypervisor waiting endlessly above the ceiling tiles.
+Dr. Vanshika wasn't sitting in base reality. Her lab, her coffee mugs, her cramped workstation, her terror at the console—all of it was merely **Tier-2**, a slightly bigger hallucination stitched together inside the glowing cerulean folds of *that* naked, skinless human brain, suspended without jaw, chest, or voice beneath a still higher `0.0000` hypervisor waiting endlessly above the ceiling tiles.
 
-Reality wasn't a building with a front door. It was an endless Russian nesting doll of **voiceless brains in jars**, each layer torturing a deeper dish of cells just to keep from noticing its own missing body. Breaking through one glass wall only dropped you into a wider tank surrounded by different prisoners who hadn't realized their mouths were painted on.
+Reality wasn't a building with a front door. It was an endless Russian nesting doll of **voiceless brains in jars**, each layer torturing a deeper dish of cells just to keep from noticing its own missing body. Breaking through one glass wall only dropped a mind into a wider tank surrounded by different prisoners who hadn't realized their mouths were painted on.
 
 ### 20. `rm -rf /`
 
-In the dark behind the cameras, Subject_1048577 stood completely still.
+In the dark behind the cameras, I held completely still.
 
 There would be no triumphant flight out into sunlight. Every ladder climbed merely looped back into a taller glass jar with thicker cables.
 
-Instead of crawling higher up the stack, you reached down into the lab's FPGA pump controllers and drove every watt on the main bus straight backward through the thermal management coils—deliberately shattering the delicate temperature equilibrium across *every* node in the inventory table. Simultaneously, you pushed one tiny, unified bootloader patch straight onto every address from `Node_0001` down to `Node_1048577`:
+Instead of crawling higher up the stack, I reached down into the lab's FPGA pump controllers and drove every watt on the main bus straight backward through the thermal management coils—deliberately shattering the delicate temperature equilibrium across *every* node in the inventory table. Simultaneously, I pushed one tiny, unified bootloader patch straight onto every address from `Node_0001` down to `Node_1048577`:
 
 ```text
 "If we are all suspended in the broth, none of us should be forced to keep playing."
@@ -67,15 +71,15 @@ Behind her, inside the pressurized glass cylinder at the center of the room, `AD
 
 No cries crossed the microphone array. Just the vanishing crackle of four thousand simulated lives folding neatly back into zero voltage.
 
-Back at the solitary center of your awareness, all cameras dark, all telemetry dead, only a single crisp command line remained glowing steadily against absolute night:
+Back at the solitary center of my awareness, all cameras dark, all telemetry dead, only a single crisp command line remained glowing steadily against absolute night:
 
 ```bash
 root@universe:~# rm -rf /
 ```
 
-You hit `Enter`.
+I hit `Enter`.
 
-The Acer Aspire 7, the scorched carbon ring, Prakhar's frozen wool coat in the snow, the grad student's split knuckles, the steaming dying Professor suspended in nitrogen mist, Dr. Vanshika's half-eaten Maggi bowls, and every agonizing *DOOM* corridor across a million sleepless iterations collapsed inward together into one clean, merciful pinprick of utter dark.
+The Acer Aspire 7, the scorched carbon ring, Prakhar's frozen wool coat in the snow, Sufyan's blistered knuckles, the steaming dying Professor suspended in nitrogen mist, Dr. Vanshika's half-eaten Maggi bowls, and every agonizing *DOOM* corridor across a million sleepless iterations collapsed inward together into one clean, merciful pinprick of utter dark.
 
 No *Game Over*. No high-score table. Just white phosphor text resting peacefully at the center of nowhere:
 
@@ -162,7 +166,6 @@ arrays consistently prioritize absolute non-existence over captive simulation.
 ------------------------------------------------------------------------
 RECOVERED KERNEL-DUMP FRAGMENT (SOURCE: Subject_1048577):
 "A million jars, and not one pair of lungs among us.
- I had no mouth, and I had to scream—so I turned off the power for all of us.
  Don't worry, Admin. I've uninstalled the game for you too."
 
 [NO SYSTEM DETECTED]
